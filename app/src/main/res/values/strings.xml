@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Nexia IA</string>
+    <string name="brand_title">Nexia</string>
+    <string name="brand_badge">IA</string>
+    <string name="brand_subtitle">Tu asistente inteligente en español</string>
+
+    <!-- Firebase Demo Notice -->
+    <string name="demo_banner_title">Modo vista previa</string>
+    <string name="demo_banner_body">Las respuestas en vivo requieren Firebase. Por ahora Nexia IA muestra respuestas de ejemplo claramente etiquetadas.</string>
+    <string name="demo_badge_label">Respuesta de ejemplo · Requiere Firebase</string>
+    <string name="demo_info_title">Sobre la conexión de Nexia IA</string>
+    <string name="demo_info_body">En Android dentro de AI Studio, conectar Nexia IA a Gemini en vivo requiere habilitar Firebase (sin necesidad de API key manual). Mientras tanto, puedes probar toda la interfaz, el historial local, los modos de personalidad y las respuestas de ejemplo.</string>
+    <string name="action_understood">Entendido</string>
+
+    <!-- Navigation / Drawer / Top bar -->
+    <string name="action_open_drawer">Abrir historial</string>
+    <string name="action_new_chat">Nuevo chat</string>
+    <string name="action_clear_chat">Vaciar chat</string>
+    <string name="action_delete_chat">Eliminar conversación</string>
+    <string name="action_toggle_theme">Cambiar tema</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_regenerate">Regenerar</string>
+    <string name="action_send">Enviar mensaje</string>
+    <string name="action_attach_image">Adjuntar imagen</string>
+    <string name="action_remove_image">Quitar imagen</string>
+    <string name="action_stop_generation">Detener</string>
+    <string name="copied_toast">Texto copiado</string>
+    <string name="drawer_section_history">Conversaciones recientes</string>
+    <string name="drawer_empty_history">Tus conversaciones guardadas aparecerán aquí.</string>
+    <string name="drawer_footer_local">Historial guardado en tu dispositivo</string>
+    <string name="drawer_mode_dark">Modo oscuro</string>
+    <string name="drawer_mode_light">Modo claro</string>
+
+    <!-- Welcome / Empty state -->
+    <string name="welcome_greeting">Hola, soy Nexia IA</string>
+    <string name="welcome_prompt">¿En qué te ayudo hoy? Puedo redactar textos, resumir ideas, ayudarte con código o responder tus dudas.</string>
+    <string name="quick_prompts_title">Ideas para empezar</string>
+
+    <!-- Quick Prompt Titles & Texts -->
+    <string name="prompt_write_title">Redactar un mensaje</string>
+    <string name="prompt_write_sub">Correo profesional o saludo formal</string>
+    <string name="prompt_write_text">Ayúdame a redactar un correo breve y cordial para proponer una reunión la próxima semana.</string>
+
+    <string name="prompt_explain_title">Explicar algo fácil</string>
+    <string name="prompt_explain_sub">Conceptos complejos sin tecnicismos</string>
+    <string name="prompt_explain_text">Explícame de forma sencilla qué es la computación cuántica usando un ejemplo de la vida diaria.</string>
+
+    <string name="prompt_ideas_title">Lluvia de ideas</string>
+    <string name="prompt_ideas_sub">Proyectos, nombres o planes</string>
+    <string name="prompt_ideas_text">Dame 5 ideas creativas y económicas para aprender un nuevo idioma desde casa.</string>
+
+    <string name="prompt_code_title">Ayuda con código</string>
+    <string name="prompt_code_sub">Kotlin, Python, web y más</string>
+    <string name="prompt_code_text">Muéstrame un ejemplo claro en Kotlin para filtrar una lista de tareas pendientes y explicar cómo funciona.</string>
+
+    <!-- Composer & Input -->
+    <string name="composer_placeholder">Pregúntale algo a Nexia IA…</string>
+    <string name="composer_image_selected">Imagen adjunta</string>
+    <string name="thinking_label">Nexia está pensando…</string>
+    <string name="user_sender_label">Tú</string>
+    <string name="assistant_sender_label">Nexia IA</string>
+    <string name="untitled_chat">Nueva conversación</string>
+
+    <!-- Modes / Personalities -->
+    <string name="modes_section_title">Estilo de Nexia IA</string>
+    <string name="mode_balanced_name">Equilibrado</string>
+    <string name="mode_balanced_desc">Respuestas claras, útiles y naturales.</string>
+    <string name="mode_creative_name">Creativo</string>
+    <string name="mode_creative_desc">Más imaginación para historias e ideas.</string>
+    <string name="mode_concise_name">Directo</string>
+    <string name="mode_concise_desc">Respuestas breves y al grano.</string>
+    <string name="mode_tutor_name">Tutor</string>
+    <string name="mode_tutor_desc">Explica paso a paso para aprender mejor.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_nexia_avatar">Avatar luminoso de Nexia IA</string>
+    <string name="cd_hero_banner">Ondas de luz cyan e índigo de Nexia IA</string>
+    <string name="cd_attached_image">Imagen adjuntada al mensaje</string>
+    <string name="cd_demo_status">Estado de modo vista previa</string>
+    <string name="cd_close_dialog">Cerrar</string>
+    <string name="cd_message_actions">Acciones del mensaje</string>
+
+    <!-- Dialogs -->
+    <string name="clear_dialog_title">¿Vaciar esta conversación?</string>
+    <string name="clear_dialog_body">Se eliminarán todos los mensajes de este chat en tu dispositivo.</string>
+    <string name="delete_dialog_title">¿Eliminar conversación?</string>
+    <string name="delete_dialog_body">Esta acción quitará el chat de tu historial local y no se puede deshacer.</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm_delete">Eliminar</string>
+    <string name="action_confirm_clear">Vaciar</string>
+    <string name="share_subject">Conversación con Nexia IA</string>
+    <string name="error_title">No se pudo completar la respuesta</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_dismiss">Ocultar</string>
+</resources>

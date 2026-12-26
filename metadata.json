@@ -1,0 +1,6 @@
+{
+  "name": "Nexia IA",
+  "description": "Tu asistente de inteligencia artificial en español para conversar, resolver dudas, crear ideas y analizar imágenes en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
